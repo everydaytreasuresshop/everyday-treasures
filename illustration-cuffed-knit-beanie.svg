@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3e8d6"/><stop offset="1" stop-color="#fbf7f0"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".55" r=".5"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="400" height="260" fill="url(#bg)"/>
+<circle cx="200" cy="140" r="125" fill="url(#glow)"/>
+<ellipse cx="200" cy="222" rx="120" ry="10" fill="#3a2f25" opacity=".08"/>
+<g fill="#c9a46a" opacity=".55">
+<path d="M42 40l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="M352 58l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path d="M360 200l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+</g>
+<g transform="translate(28 214)"><path d="M0 0c10-14 26-14 34 0-10-4-24-4-34 0z" fill="#5f7d5a"/><path d="M30 2c10-14 26-14 34 0-10-4-24-4-34 0z" fill="#4c6a48"/><circle cx="32" cy="2" r="5" fill="#b23b33"/><circle cx="40" cy="-2" r="4" fill="#c4473d"/></g>
+
+<g stroke="#3a2f25" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M120 176c0-66 36-104 80-104s80 38 80 104z" fill="#b5652f"/>
+<rect x="110" y="166" width="180" height="46" rx="10" fill="#9c5426"/>
+<rect x="178" y="176" width="44" height="26" rx="3" fill="#e8c27a"/>
+</g>
+<clipPath id="hat"><path d="M120 176c0-66 36-104 80-104s80 38 80 104z"/></clipPath><g stroke="#8a4520" stroke-width="3" opacity=".7" clip-path="url(#hat)"><path d="M136 72v94"/><path d="M152 72v94"/><path d="M168 72v94"/><path d="M184 72v94"/><path d="M200 72v94"/><path d="M216 72v94"/><path d="M232 72v94"/><path d="M248 72v94"/><path d="M264 72v94"/></g>
+<g stroke="#7f3f1c" stroke-width="3"><path d="M122 170v38"/><path d="M134 170v38"/><path d="M146 170v38"/><path d="M158 170v38"/><path d="M170 170v38"/><path d="M182 170v38"/><path d="M194 170v38"/><path d="M206 170v38"/><path d="M218 170v38"/><path d="M230 170v38"/><path d="M242 170v38"/><path d="M254 170v38"/><path d="M266 170v38"/><path d="M278 170v38"/></g>
+</svg>
