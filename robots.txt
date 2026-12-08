@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://everydaytreasuresshop.github.io/everyday-treasures/sitemap.xml
